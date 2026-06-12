@@ -1,0 +1,26 @@
+@use '../../styles/variables' as *;
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: $radius-sm;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.inStock {
+  background: #e6f2ec;
+  color: $color-success;
+}
+
+.lowStock {
+  background: #fff4d6;
+  color: $color-warning;
+}
+
+.soldOut {
+  background: #f5e8e8;
+  color: $color-danger;
+}

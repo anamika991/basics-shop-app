@@ -1,0 +1,120 @@
+@use '../styles/variables' as *;
+
+.backLink {
+  display: inline-block;
+  margin-bottom: $spacing-lg;
+  font-size: 0.9375rem;
+  color: $color-text-muted;
+
+  &:hover {
+    color: $color-text;
+  }
+}
+
+.layout {
+  display: grid;
+  gap: $spacing-xl;
+
+  @media (min-width: $breakpoint-md) {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+.imagePanel {
+  background: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  padding: $spacing-xl;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image {
+  max-height: 360px;
+  object-fit: contain;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.category {
+  font-size: 0.8125rem;
+  color: $color-text-muted;
+  text-transform: capitalize;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.price {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.description {
+  color: $color-text-muted;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.optionGroup {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.optionLabel {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-sm;
+}
+
+.option {
+  min-width: 44px;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid $color-border;
+  border-radius: $radius-sm;
+  background: $color-surface;
+  font-size: 0.875rem;
+  cursor: pointer;
+
+  &:hover {
+    border-color: $color-text-muted;
+  }
+}
+
+.optionActive {
+  border-color: $color-accent;
+  background: #eef3f0;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+  margin-top: $spacing-sm;
+}
+
+.centered {
+  display: flex;
+  justify-content: center;
+  padding: $spacing-xl 0;
+}
+
+.stockNote {
+  font-size: 0.875rem;
+  color: $color-text-muted;
+}

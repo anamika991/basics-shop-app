@@ -1,0 +1,58 @@
+@use '../../styles/variables' as *;
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $spacing-sm;
+  padding: 0.6rem 1.1rem;
+  border: 1px solid transparent;
+  border-radius: $radius-sm;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, opacity 0.15s;
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.primary {
+  background: $color-accent;
+  color: #fff;
+
+  &:hover:not(:disabled) {
+    background: $color-accent-hover;
+  }
+}
+
+.secondary {
+  background: $color-surface;
+  color: $color-text;
+  border-color: $color-border;
+
+  &:hover:not(:disabled) {
+    border-color: $color-text-muted;
+  }
+}
+
+.ghost {
+  background: transparent;
+  color: $color-text;
+  padding: 0.4rem 0.6rem;
+
+  &:hover:not(:disabled) {
+    background: rgba(0, 0, 0, 0.05);
+  }
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.small {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.875rem;
+}

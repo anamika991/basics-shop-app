@@ -1,0 +1,92 @@
+@use '../../styles/variables' as *;
+
+.item {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: $spacing-md;
+  padding: $spacing-md 0;
+  border-bottom: 1px solid $color-border;
+}
+
+.image {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  background: #fafaf8;
+  border-radius: $radius-sm;
+  padding: $spacing-xs;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xs;
+  min-width: 0;
+}
+
+.title {
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.variant {
+  font-size: 0.8125rem;
+  color: $color-text-muted;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $spacing-sm;
+  margin-top: $spacing-xs;
+}
+
+.qtyControls {
+  display: flex;
+  align-items: center;
+  gap: $spacing-xs;
+}
+
+.qtyBtn {
+  width: 28px;
+  height: 28px;
+  border: 1px solid $color-border;
+  border-radius: $radius-sm;
+  background: $color-surface;
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1;
+
+  &:hover {
+    border-color: $color-text-muted;
+  }
+}
+
+.qty {
+  min-width: 24px;
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+.lineTotal {
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.removeBtn {
+  align-self: flex-start;
+  margin-top: $spacing-xs;
+  padding: 0;
+  background: none;
+  border: none;
+  color: $color-text-muted;
+  font-size: 0.8125rem;
+  cursor: pointer;
+  text-decoration: underline;
+
+  &:hover {
+    color: $color-danger;
+  }
+}

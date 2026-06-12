@@ -1,0 +1,22 @@
+@use '../styles/variables' as *;
+
+.pageHeader {
+  margin-bottom: $spacing-lg;
+}
+
+.heading {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: $spacing-xs;
+}
+
+.subtext {
+  color: $color-text-muted;
+  font-size: 0.9375rem;
+}
+
+.centered {
+  display: flex;
+  justify-content: center;
+  padding: $spacing-xl 0;
+}
